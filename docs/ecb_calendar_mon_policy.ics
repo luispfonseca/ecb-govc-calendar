@@ -90,14 +90,14 @@ END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20271028
 DTSTART;VALUE=DATE:20271027
-SUMMARY:ECB GovC: monetary policy meeting in Frankfurt (Day 1)
+SUMMARY:ECB GovC: monetary policy meeting hosted by ????????? ??????? ????? (Bulgarian National Bank) (Day 1)
 UID:ca6af7456b0088abad9a69f9f620f5ac-2027-10-27
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 DTEND;VALUE=DATE:20271029
 DTSTART;VALUE=DATE:20271028
-SUMMARY:ECB GovC: monetary policy meeting in Frankfurt (Day 2), followed by press conference
+SUMMARY:ECB GovC: monetary policy meeting hosted by ????????? ??????? ????? (Bulgarian National Bank), followed by press conference
 UID:ca6af7456b0088abad9a69f9f620f5ac-2027-10-28
 SEQUENCE:0
 END:VEVENT
